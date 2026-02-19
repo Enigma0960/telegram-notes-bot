@@ -1,0 +1,6 @@
+## Заметки за день: {{ date }}
+{% for note in notes %}
+### [{{ note.time }}]
+
+{{ note.text }}
+{% endfor %}
